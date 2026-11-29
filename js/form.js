@@ -71,6 +71,8 @@ export function initForm(form = document.querySelector('#form-cotizar')) {
     const url = buildWhatsAppUrl(buildMessage(fields));
     window.open(url, '_blank', 'noopener');
     showOpened(url);
+    // Medición: solo que hubo una consulta, sin ningún dato de quien la hizo.
+    window.gtag?.('event', 'generate_lead', { lead_source: 'formulario_web' });
   });
 
   form.addEventListener('input', (event) => {

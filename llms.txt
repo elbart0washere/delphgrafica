@@ -21,7 +21,7 @@
   - Tarjetas personales y de fidelización.
   - Tags y etiquetas.
 - Laminados: placas rígidas en PVC, alto impacto, espumado y corrugado, para carteles y señalética.
-- Merchandising y corporativos: productos con la identidad de una marca o una empresa.
+- Merchandising y Corporativos: productos con la identidad de una marca o una empresa.
   - Remeras, pines, calcos y stickers.
   - Packaging con la marca del cliente: bolsas, cajas y fajas.
 - Diseño: si el cliente no tiene el archivo, el diseño se arma a partir de su idea.

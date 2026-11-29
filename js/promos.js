@@ -1,15 +1,22 @@
 // Sección de promos de la portada: oculta las promos vencidas y arma el carrusel.
 import { hoyEnArgentina, vigente } from './promos-logic.js';
+import { shuffle } from './shuffle.js';
 
 const ICONO_FLECHA = '<svg class="i" aria-hidden="true"><use href="#i-arrow-right"/></svg>';
 
-export function initPromos(root = globalThis.document, hoy = hoyEnArgentina()) {
+export function initPromos(root = globalThis.document, hoy = hoyEnArgentina(), random = Math.random) {
   const section = root?.querySelector('#promos');
   if (!section) return;
 
   // Cada grupo declara hasta cuándo vale (`data-hasta`). Sin JS quedan todos a la vista; con JS, el que venció se va solo.
   const grupos = [...section.querySelectorAll('[data-promos]')];
   for (const grupo of grupos) grupo.hidden = !vigente(grupo.dataset.hasta, hoy);
+
+  // Orden al azar en cada visita, para que no sea siempre la misma la que se ve primero. Sin JS queda el del HTML.
+  for (const grupo of grupos) {
+    const lista = grupo.querySelector('.promo-list');
+    lista?.append(...shuffle([...lista.children], random));
+  }
 
   // Si ya no queda ninguna promo vigente, desaparece la sección entera (con su espacio).
   const visibles = grupos.filter((grupo) => !grupo.hidden);

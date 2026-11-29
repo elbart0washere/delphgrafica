@@ -34,6 +34,8 @@
   <meta name="theme-color" content="#dc078b">
   <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/styles.css?v=3cf786d1">
+  <script type="importmap">{"imports":{"./js/form-logic.js":"./js/form-logic.js?v=390836b2","./js/form.js":"./js/form.js?v=390836b2","./js/nieve-logic.js":"./js/nieve-logic.js?v=390836b2","./js/nieve.js":"./js/nieve.js?v=390836b2","./js/pedido-logic.js":"./js/pedido-logic.js?v=390836b2","./js/pedido-upload.js":"./js/pedido-upload.js?v=390836b2","./js/promos-logic.js":"./js/promos-logic.js?v=390836b2","./js/promos.js":"./js/promos.js?v=390836b2","./js/shuffle.js":"./js/shuffle.js?v=390836b2","./js/video.js":"./js/video.js?v=390836b2"}}</script>
+  <script type="module" src="js/medicion.js?v=390836b2"></script>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-brand-whatsapp" viewBox="0 0 24 24"><path d="M3 21l1.65 -3.8a9 9 0 1 1 3.4 2.9l-5.05 .9" /><path d="M9 10a.5 .5 0 0 0 1 0v-1a.5 .5 0 0 0 -1 0v1a5 5 0 0 0 5 5h1a.5 .5 0 0 0 0 -1h-1a.5 .5 0 0 0 0 1" /></symbol><symbol id="i-brand-instagram" viewBox="0 0 24 24"><path d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4l0 -8" /><path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M16.5 7.5v.01" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></symbol><symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" /><path d="M3 7l9 6l9 -6" /></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6l-12 12" /><path d="M6 6l12 12" /></symbol><symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 6l-6 6l6 6" /></symbol><symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 6l6 6l-6 6" /></symbol><symbol id="i-upload" viewBox="0 0 24 24"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /><path d="M7 9l5 -5l5 5" /><path d="M12 4l0 12" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10" /></symbol></svg>
@@ -55,7 +57,7 @@
         <a class="link" href="index.html"><svg class="i" aria-hidden="true" style="transform:scaleX(-1)"><use href="#i-arrow-right"/></svg> Volver al inicio</a>
         <p class="eyebrow" style="margin-top:24px">Legales</p>
         <h1 id="privacidad-titulo" class="title">Política de privacidad</h1>
-        <p class="pedido-intro">Esta política explica qué datos recibe Gráfica Delph cuando enviás un pedido desde el sitio, para qué los usa y cómo los cuida. Última actualización: octubre de 2026.</p>
+        <p class="pedido-intro">Esta política explica qué datos recibe Gráfica Delph cuando enviás un pedido desde el sitio, para qué los usa y cómo los cuida. Última actualización: noviembre de 2026.</p>
 
         <h2>Quién es responsable</h2>
         <p>Gráfica Delph, taller ubicado en Paso del Rey, Moreno, Buenos Aires. Para cualquier consulta sobre tus datos escribinos a <a class="link" href="mailto:clientes@delphgrafica.com.ar">clientes@delphgrafica.com.ar</a>.</p>
@@ -84,7 +86,7 @@
         <p>El envío de tus archivos viaja por una conexión cifrada y solo accede a ellos el equipo del taller. El número de pedido es solo una referencia: conocerlo no permite ver ni modificar nada.</p>
 
         <h2>Cookies</h2>
-        <p>El sitio usa Google Analytics para saber cuántas personas lo visitan, desde qué dispositivo y qué páginas miran, y así mejorarlo. Para eso Google instala en tu navegador cookies propias de la herramienta (<code>_ga</code> y <code>_ga_</code> seguida de un código) y recibe datos de la visita: las páginas que mirás, el tipo de dispositivo y de navegador y tu ubicación aproximada. No usamos esa información para identificarte ni para publicidad. Google puede tratarla en servidores fuera de Argentina.</p>
+        <p>El sitio usa Google Analytics para saber cuántas personas lo visitan, desde qué dispositivo y qué páginas miran, y así mejorarlo. Para eso Google instala en tu navegador cookies propias de la herramienta (<code>_ga</code> y <code>_ga_</code> seguida de un código) y recibe datos de la visita: las páginas que mirás, el tipo de dispositivo y de navegador y tu ubicación aproximada. También registra cuándo tocás los botones de WhatsApp o «Cómo llegar» y cuándo enviás una consulta o un pedido, sin tu nombre, email ni teléfono. No usamos esa información para identificarte ni para publicidad. Google puede tratarla en servidores fuera de Argentina.</p>
         <p>Podés evitarlo desactivando las cookies en tu navegador o instalando el <a class="link" href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener">complemento de inhabilitación de Google Analytics</a>. La verificación anti-robots de Cloudflare también puede usar sus propias tecnologías para funcionar.</p>
 
         <h2>Cambios</h2>

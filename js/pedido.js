@@ -419,6 +419,8 @@ async function send() {
     }
     const order = await finalizeOrder({ fetchImpl, draftToken: state.draft.draftToken });
     showDone(order);
+    // Medición: el producto, sin datos del cliente ni número de pedido.
+    window.gtag?.('event', 'pedido_enviado', { producto: state.product?.slug });
   } catch (error) {
     handleError(error);
   } finally {
